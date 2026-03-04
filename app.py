@@ -11,6 +11,7 @@ class CalculadoraApp:
         
         self.expressao = ""
         
+        
         self.display_var = tk.StringVar()
         self.display = tk.Entry(root, textvariable=self.display_var, font=('Arial', 20), bd=10, insertwidth=2, width=14, borderwidth=4, justify='right')
         self.display.grid(row=0, column=0, columnspan=4, pady=10)
